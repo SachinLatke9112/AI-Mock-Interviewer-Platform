@@ -2,10 +2,6 @@
 
 An intelligent, full-stack application that conducts realistic, voice-based technical mock interviews. Powered by Llama 3 (via Groq) and OpenAI's Whisper (via Groq), this platform acts as an AI hiring manager that evaluates your answers in real-time, adapts its follow-up questions to your experience level, and provides comprehensive feedback.
 
-<p align="center">
-  <img src="./docs/dashboard.jpg" alt="AI Interview Dashboard" width="800"/>
-</p>
-
 ## ✨ Features
 
 - **Dynamic Voice Interviews**: Talk to the AI through your microphone; hear its questions spoken out loud using browser Text-to-Speech (TTS).
