@@ -3,7 +3,7 @@ import json
 from groq import Groq
 from app.config import GROQ_API_KEY
 
-MODEL = "llama3-70b-8192"
+MODEL = "openai/gpt-oss-120b"
 
 
 def get_client():
